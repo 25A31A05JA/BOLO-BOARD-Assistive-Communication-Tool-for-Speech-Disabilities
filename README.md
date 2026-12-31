@@ -1,0 +1,1 @@
+# BOLO-BOARD-Assistive-Communication-Tool-for-Speech-Disabilities
